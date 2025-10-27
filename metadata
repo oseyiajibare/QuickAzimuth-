@@ -1,0 +1,16 @@
+[general]
+name=QuickAzimuth+
+description=Enhanced azimuth and distance digitizing plugin with support for Minna and WGS84 datums.
+version=3.0
+qgisMinimumVersion=3.0
+author=Seyi Ajibare
+email=oseyiajibare@gmail.com
+about=Digitize polygons and lines using azimuths and distances in different datums (Minna/WGS84).
+category=Digitizing
+icon=icon.png
+homepage=https://github.com/oseyiajibare/QuickAzimuth-
+tracker=https://github.com/oseyiajibare/QuickAzimuth-/issues
+repository=https://github.com/oseyiajibare/QuickAzimuth-
+tags=polygon,editing,azimuth,snapping,land administration,surveying,qgis,delineation,distance,digitizing
+experimental=False
+deprecated=False
